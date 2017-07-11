@@ -1,7 +1,7 @@
 # Emacs learning tutorial for starters and maybe useful for others.
 
 
-Basic emacs commands (EmacsWiki reference)[https://www.emacswiki.org/emacs/EmacsNewbieKeyReference]
+Basic emacs commands [EmacsWiki reference](https://www.emacswiki.org/emacs/EmacsNewbieKeyReference)
 
 Quit Emacs: `C-x C-c`  
 
@@ -131,7 +131,7 @@ Recenter the screen at the bottom: `C-- C-l` or `C-u - C-l`
 
 
 ### Keyboard macro usage
-(Stackoverflow reference)[http://stackoverflow.com/questions/761706/in-emacs-edit-multiple-lines-at-once/21725509#21725509]  
+[Stackoverflow reference](http://stackoverflow.com/questions/761706/in-emacs-edit-multiple-lines-at-once/21725509#21725509)   
 Place cursor at first line  
 Press C-x ( to start recording macro [At this point all your key inputs are being recorded so please follow the instructions carefully]  
 Press C-a to go to the beginning of the line  
@@ -153,7 +153,7 @@ C-M-SPC   mark-sexp  Put the mark at the end of the sexp.
 ### Emacs modes
 
 #### dumb-jump mode  
-Reference (dump-jump)[https://github.com/jacktasia/dumb-jump]  
+Reference [dump-jump](https://github.com/jacktasia/dumb-jump)  
 M-x dumb-jump-mode  
 dumb-jump-go C-M-g core functionality. Attempts to jump to the definition for the thing under point  
 dumb-jump-back C-M-p jumps back to where you were when you jumped. These are chained so if you go down a rabbit hole you can get back out or where you want to be.  
@@ -165,7 +165,7 @@ dumb-jump-go-prompt exactly like dumb-jump-go but prompts user for function to j
 
 ### Language specifics
 #### Scala  
-(Ensime)[http://ensime.org/editors/emacs/userguide/]  
+[Ensime](http://ensime.org/editors/emacs/userguide/)  
 `C-c C-v z` to launch the embedded Scala REPL  
 Typing `C-c C-c e` lists all errors and warnings in a separate window  
 Hovering the mouse over a highlighted error or typing `C-c C-v e` displays the error details in the echo area
