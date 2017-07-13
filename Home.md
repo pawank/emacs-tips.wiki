@@ -150,6 +150,14 @@ C-M-b     backward-sexp  Move backward over a balanced expression
 C-M-k     kill-sexp  Kill balanced expression forward  
 C-M-SPC   mark-sexp  Put the mark at the end of the sexp.  
 
+### Bookmarks
+Some bookmarking commands to get you started:
+
+`C-x r m` – set a bookmark at the current location (e.g. in a file)  
+`C-x r b` – jump to a bookmark  
+`C-x r l` – list your bookmarks  
+`M-x bookmark-delete` – delete a bookmark by name  
+
 ### Emacs modes
 
 #### dumb-jump mode  
